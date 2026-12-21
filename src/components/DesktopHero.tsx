@@ -72,24 +72,27 @@ export function DesktopHero() {
         <div aria-live="polite" className="bubble">
           {bubbleText}
         </div>
-        <button
-          type="button"
-          aria-label={`Say hello to ${PROFILE.shortName}`}
-          className="avatar"
-          onPointerEnter={() => setBubbleText("hey, you!")}
-          onPointerLeave={() => setBubbleText("welcome!")}
-          onFocus={() => setBubbleText("say hi!")}
-          onBlur={() => setBubbleText("welcome!")}
-          onClick={handleAvatarClick}
-        >
-          <Image
-            src={PROFILE.avatarUrl}
-            alt={`Glossy 3D stylized portrait avatar of ${PROFILE.name}`}
-            width={250}
-            height={250}
-            priority
-          />
-        </button>
+        <div className="avatar-stage">
+          <div aria-hidden="true" className="avatar-aura" />
+          <button
+            type="button"
+            aria-label={`Say hello to ${PROFILE.shortName}`}
+            className="avatar"
+            onPointerEnter={() => setBubbleText("hey, you!")}
+            onPointerLeave={() => setBubbleText("welcome!")}
+            onFocus={() => setBubbleText("say hi!")}
+            onBlur={() => setBubbleText("welcome!")}
+            onClick={handleAvatarClick}
+          >
+            <Image
+              src={PROFILE.avatarUrl}
+              alt={`Glossy 3D stylized portrait avatar of ${PROFILE.name}`}
+              width={255}
+              height={255}
+              priority
+            />
+          </button>
+        </div>
         <p>{PROFILE.heroPitch}</p>
         <a className="explore" href="#work">
           Explore my work ↓
