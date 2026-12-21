@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://baibhav-portfolio-two.vercel.app"),
   title: "Baibhav Kumar — Software Engineer, Creator & Developer",
   description:
     "Baibhav Kumar — CSE ’29 at NMIT Bengaluru. Full-stack web platforms, autonomous robotics & computer vision, applied AI, and interactive 3D software.",
@@ -25,6 +26,21 @@ export const metadata: Metadata = {
     description:
       "Full-stack systems, autonomous robotics, applied AI, and hackathon-winning 3D experiences.",
     siteName: "Baibhav Kumar",
+    images: [
+      {
+        url: "/linkedin-showcase.png",
+        width: 1200,
+        height: 627,
+        alt: "Baibhav Kumar interactive portfolio showcase",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Baibhav Kumar — Software Engineer, Creator & Developer",
+    description:
+      "Full-stack systems, autonomous robotics, applied AI, and hackathon-winning 3D experiences.",
+    images: ["/linkedin-showcase.png"],
   },
 };
 
